@@ -1,2 +1,1 @@
-Bienvenido a la wiki de FunkTheCode2023!
-Aquí encontrarás la información de nuestros proyectos
+![](https://github.com/CodeSystem2022/FunkTheCode2023/blob/main/LibreriaPOO/imagenes/Funk%20The%20Code.jpg)
