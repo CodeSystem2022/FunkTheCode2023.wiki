@@ -1,1 +1,2 @@
-Welcome to the FunkTheCode2023 wiki!
+Bienvenido a la wiki de FunkTheCode2023!
+Aquí encontrarás la información de nuestros proyectos
