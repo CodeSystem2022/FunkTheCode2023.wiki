@@ -13,8 +13,12 @@ Una vez hecho esto, nos dirá que creamos la cuenta de manera exitosa y podremos
 
  El programa nos pedirá que ingresemos un autor y seleccionará aleatoriamente cinco libros, mostrando también los precios. 
 
-Por último nos pedirá que seleccionemos una opción entre las cinco que nos muestra en consola y nos preguntará si deseamos realizar la compra:
+Seleccionamos una opción entre las cinco que nos muestra en consola y nos preguntará si deseamos realizar la compra:
 
 # ![](https://github.com/CodeSystem2022/FunkTheCode2023/blob/main/LibreriaPOO/imagenes/inicio4.jpg)
+
+Por último nos redirecciona a Mercado Libre y muestra el título que seleccionamos
+
+
 
 
