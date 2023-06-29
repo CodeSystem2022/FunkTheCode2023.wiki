@@ -1,0 +1,1 @@
+El proyecto consiste en un programa que permite crear un usuario y buscar cinco libros de manera rápida, mediante el nombre de un autor. Este mismo selecciona al azar los libros que se muestran en consola, pudiendo comprar más de un libro a la vez, obtiene los precios y muestra el costo de la compra.
